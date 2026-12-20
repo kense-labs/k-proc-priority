@@ -1,6 +1,6 @@
 # k-proc-priority
 
-K0137 · 调度优先级 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0137 · 调度优先级 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 POSIX nice(-20..19) 调度优先级控制器，校验范围并强制非特权调用不得调高优先级(降低 nice 值)，允许同值幂等或降低优先级。
 
@@ -11,7 +11,7 @@ POSIX nice(-20..19) 调度优先级控制器，校验范围并强制非特权调
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import proc_priority;`：
 
 ```sh
-k add kense-labs/k-proc-priority --version "^0.1.0"
+k add kense-labs/k-proc-priority --version "^0.1.1"
 k lock
 k audit
 ```
