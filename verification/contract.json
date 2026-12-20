@@ -1,0 +1,8 @@
+{
+  "scope": "POSIX nice(-20..19) 调度优先级控制器，校验范围并强制非特权调用不得调高优先级(降低 nice 值)，允许同值幂等或降低优先级。",
+  "domain": "特权/非特权模式、当前 nice=0 与目标 nice {-21,-20,-1,0,5,19,20} 的全组合，验证权限与边界校验。",
+  "mutant": [
+    "if !privileged && new_nice < st.nice",
+    "if !privileged && new_nice <= st.nice"
+  ]
+}
