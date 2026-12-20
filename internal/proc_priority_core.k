@@ -1,4 +1,4 @@
-namespace core;
+namespace proc_priority_core;
 import std;
 
 fn in_nice_range(v: i64) -> bool {
