@@ -3,8 +3,12 @@
 建议导入名为 `proc_priority`。以下为讨论用伪签名，未承诺 K ABI。
 
 ```text
-set_priority(input, options) -> Result
-priority_diagnostic(error) -> Diagnostic
+set_priority(st: PriorityState&, new_nice: i64, privileged: bool) -> i64
+adjust_priority(st: PriorityState&, delta: i64, privileged: bool) -> i64
+clamp_nice(v: i64) -> i64
+bucket_name(bucket: i64) -> const u8[:]
+is_elevated(st: PriorityState&) -> bool
+priority_diagnostic(rc: i64) -> const u8[:]
 ```
 
 | 契约 | 含义 |

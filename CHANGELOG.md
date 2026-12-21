@@ -2,6 +2,11 @@
 
 All notable changes to `k-proc-priority` follow [SemVer 2.0.0](https://semver.org/) and the K ecosystem versioning policy.
 
+## [0.2.0] - 2026-12-21
+
+### Added
+- Added `adjust_priority`, `clamp_nice`, `bucket_name`, and `is_elevated` to complete the `proc_priority` API.
+
 ## [0.1.3] - 2026-12-21
 
 ### Performance & Verification

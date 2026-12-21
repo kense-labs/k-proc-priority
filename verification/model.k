@@ -29,4 +29,9 @@ fn main() {
             }
         }
     }
+    var st = proc_priority::PriorityState { nice: 0, bucket: 1 };
+    let rc1 = proc_priority::adjust_priority(st, -5, true);
+    law(k, true, rc1 == 0 && proc_priority::is_elevated(st), st.nice == -5 && proc_priority::clamp_nice(-50) == -20); k += 1;
+    let rc2 = proc_priority::adjust_priority(st, -1, false);
+    law(k, false, rc2 == 0, st.nice == -5 && proc_priority::clamp_nice(50) == 19); k += 1;
 }
