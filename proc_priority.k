@@ -7,13 +7,13 @@ struct PriorityState {
     bucket: i64 = 1,
 }
 
-fn priority_diagnostic(rc: i64) -> const u8[:] {
+inline fn priority_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "nice value out of -20..19"; }
     return "raising priority requires privilege";
 }
 
-fn set_priority(st: PriorityState&, new_nice: i64, privileged: bool) -> i64 {
+inline fn set_priority(st: PriorityState&, new_nice: i64, privileged: bool) -> i64 {
     if !proc_priority_core::in_nice_range(new_nice) {
         return 1;
     }
