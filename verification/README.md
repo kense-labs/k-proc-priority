@@ -1,19 +1,19 @@
 # 有限域契约验证
 
-- 实现提交 `a6d088d9c321b584572def22270c24f04824708b`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
+- 实现提交 `cee530e515309bc135876b5c2af45f5a15457c09`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
 - [端到端程序](../tests/e2e.k) 通过。验证范围为POSIX nice(-20..19) 调度优先级控制器，校验范围并强制非特权调用不得调高优先级(降低 nice 值)，允许同值幂等或降低优先级。
-- [独立判据及枚举](model.k) 生成 32 个观察值，期望为真的有 19 个，为假的有 13 个。
+- [独立判据及枚举](model.k) 生成 34 个观察值，期望为真的有 20 个，为假的有 14 个。
 - 输入边界为特权/非特权模式、当前 nice=0 与目标 nice {-21,-20,-1,0,5,19,20} 的全组合，验证权限与边界校验。
-- 契约文件 SHA-256 为 `4577248d889a5576266d70d11ca15ee731ab4d918409f738b54f29ce0cca528b`。
+- 契约文件 SHA-256 为 `bf14f9e68f30c4a7aad1092e4bab99a9e76de5f83cd3ad1aae5758f454c9bf9b`。
 
 ## 结果
 
 ```text
-states: 63 generated, 32 distinct, 0 left on queue, depth 2
-actions (times enabled): Done=31 Evaluate=31
+states: 67 generated, 34 distinct, 0 left on queue, depth 2
+actions (times enabled): Done=33 Evaluate=33
 VERDICT: PASS
-states: 65 generated, 33 distinct, 0 left on queue, depth 2
-actions (times enabled): Done=32 Evaluate=32
+states: 69 generated, 35 distinct, 0 left on queue, depth 2
+actions (times enabled): Done=34 Evaluate=34
 VERDICT: PASS
 ```
 
