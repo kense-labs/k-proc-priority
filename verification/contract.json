@@ -4,5 +4,12 @@
   "mutant": [
     "if !privileged && new_nice < st.nice",
     "if !privileged && new_nice <= st.nice"
-  ]
+  ],
+  "verifiedBounds": {
+    "full": 34,
+    "prefix": 33,
+    "previousFull": 32,
+    "previousSource": "a6d088d9c321b584572def22270c24f04824708b",
+    "preservedRowsSha256": "c8acd4c3db534ac95e8be69f8d3342f8d5713e8bd8e56fd376ef5a911926fe8f"
+  }
 }
